@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description"
+        content="Contact Frosted Dreams for custom cake inquiries, catering, reviews, and bakery news." />
+    <meta name="author" content="Frosted Dreams" />
+    <title>Contact &amp; Orders | Frosted Dreams</title>
+    <!-- Favicon -->
+    <link rel="icon" type="image/jpeg" href="assets/logo.jpg" />
+    <link rel="apple-touch-icon" href="assets/logo.jpg" />
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Lato:wght@400;700;900&family=Open+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Roboto:wght@400;500;700&display=swap"
+        rel="stylesheet" />
+    <!-- Core theme CSS (includes Bootstrap) -->
+    <link href="css/styles.css" rel="stylesheet" />
+</head>
+
+<body class="fd-home-page">
+    <div class="fd-home-parallax-bg" aria-hidden="true"></div>
+    <!-- Sticky Responsive Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top fd-navbar">
+        <div class="container px-4 px-lg-5">
+            <a class="navbar-brand d-flex align-items-center gap-2" href="index.html">
+                <img src="assets/logo.jpg" alt="Frosted Dreams logo" class="fd-brand-logo" />
+                <span>Frosted Dreams</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="About.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="Services.html">Services</a></li>
+                    <li class="nav-item"><a class="nav-link active" aria-current="page" href="Contact.html">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <header class="fd-page-header">
+        <div class="container px-4 px-lg-5">
+            <span class="fd-eyebrow">We'd Love to Hear From You</span>
+            <h1 class="display-5 fw-bold mb-2">Contact &amp; Custom Orders</h1>
+            <p class="lead text-muted mx-auto mb-0" style="max-width: 640px;">
+                Reach out with questions, event catering requests, or custom cake ideas—our pastry team will get back to
+                you promptly.
+            </p>
+        </div>
+    </header>
+
+    <!-- Page Content -->
+    <main class="container px-4 px-lg-5 my-5">
+        <section class="row g-4 mb-5">
+            <!-- Contact Form -->
+            <div class="col-lg-7">
+                <div class="fd-widget-panel h-100">
+                    <h2 class="h4 mb-3">Send Us a Message</h2>
+                    <form id="contactForm">
+                        <div class="mb-3">
+                            <label for="name" class="form-label fw-semibold">Name</label>
+                            <input type="text" class="form-control" id="name" name="name" placeholder="Your Name"
+                                required />
+                        </div>
+                        <div class="mb-3">
+                            <label for="email" class="form-label fw-semibold">Email Address</label>
+                            <input type="email" class="form-control" id="email" name="email" placeholder="Your Email"
+                                required />
+                        </div>
+                        <div class="mb-3">
+                            <label for="message" class="form-label fw-semibold">Message</label>
+                            <textarea class="form-control" id="message" name="message" rows="5"
+                                placeholder="Tell us about your event, preferred flavors, or inquiry..."
+                                required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Send on WhatsApp</button>
+                        <div id="formFeedback" class="mt-3" aria-live="polite"></div>
+                    </form>
+                    <script>
+                    document.getElementById('contactForm').addEventListener('submit', function (e) {
+                        e.preventDefault();
+                        e.stopImmediatePropagation(); // stops any older handler in scripts.js
+                        var f = e.target;
+                        var text = 'Name: ' + f.elements['name'].value +
+                            '\nEmail: ' + f.elements['email'].value +
+                            '\n\n' + f.elements['message'].value;
+                        var url = 'https://wa.me/233545096198?text=' + encodeURIComponent(text);
+                        window.open(url, '_blank', 'noopener');
+                        var out = document.getElementById('formFeedback');
+                        out.textContent = 'Press send in WhatsApp to finish. If it did not open, ';
+                        var a = document.createElement('a');
+                        a.href = url;
+                        a.textContent = 'open WhatsApp here.';
+                        out.appendChild(a);
+                    });
+                    </script>
+                </div>
+            </div>
+
+            <!-- Contact Details -->
+            <div class="col-lg-5">
+                <div class="fd-widget-panel h-100">
+                    <h2 class="h4 mb-3">Get in Touch</h2>
+                    <p class="mb-2"><strong>Location:</strong> No.3 New Market Road, Kwabenya, ST</p>
+                    <p class="mb-2"><strong>Phone:</strong> <a href="tel:+233502357111">+233 502-357-111</a></p>
+                    <p class="mb-2"><strong>Email:</strong> <a
+                            href="mailto:info@frosteddreams.com">info@frosteddreams.com</a></p>
+                    <div class="d-flex flex-wrap gap-2 my-3">
+                        <a class="btn btn-outline-bakery btn-sm"
+                            href="https://www.linkedin.com/in/samuel-saforo-260576337" target="_blank"
+                            rel="noopener noreferrer">LinkedIn</a>
+                        <a class="btn btn-primary btn-sm" href="https://wa.me/233545096198" target="_blank"
+                            rel="noopener noreferrer">Chat on WhatsApp</a>
+                    </div>
+                    <hr class="my-4" />
+                    <h3 class="h5 mb-3">Business Hours</h3>
+                    <ul class="list-unstyled small mb-0">
+                        <li class="d-flex justify-content-between py-1 border-bottom">
+                            <span>Monday – Friday</span><strong>8:00 AM – 8:00 PM</strong>
+                        </li>
+                        <li class="d-flex justify-content-between py-1 border-bottom">
+                            <span>Saturday</span><strong>9:00 AM – 6:00 PM</strong>
+                        </li>
+                        <li class="d-flex justify-content-between py-1">
+                            <span>Sunday</span><strong>Closed</strong>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Find Us Map -->
+        <section class="my-5" aria-labelledby="find-us-heading">
+            <div class="text-center mb-4">
+                <span class="fd-eyebrow">Location</span>
+                <h2 id="find-us-heading" class="h2 fw-bold mb-2">Find Us</h2>
+                <p class="text-muted mb-0">Visit our bakery at No. 3 New Market Road, New Kwabenya, Accra, Ghana.</p>
+            </div>
+            <div class="fd-widget-panel p-2 p-md-3">
+                <div class="ratio ratio-21x9 rounded overflow-hidden" style="min-height: 320px;">
+                    <iframe
+                        title="Map showing New Kwabenya, Accra, Ghana"
+                        src="https://www.google.com/maps?q=New+Kwabenya,+Accra,+Ghana&amp;output=embed"
+                        loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade"
+                        allowfullscreen>
+                    </iframe>
+                </div>
+                <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 pt-3 px-1">
+                    <span class="small text-muted">New Kwabenya, Accra, Ghana</span>
+                    <a class="btn btn-outline-bakery btn-sm"
+                        href="https://www.google.com/maps/search/?api=1&amp;query=New+Kwabenya,+Accra,+Ghana"
+                        target="_blank" rel="noopener noreferrer">Open in Google Maps</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Customer Reviews -->
+        <section class="my-5">
+            <div class="text-center mb-4">
+                <span class="fd-eyebrow">Testimonials</span>
+                <h2 class="h2 fw-bold">Loved by Our Customers</h2>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="fd-testimonial-card text-center">
+                        <img src="assets/testimonial-1.jpg" alt="Customer testimonial - Data Analyst"
+                            class="rounded-circle mb-3 fd-testimonial-avatar" width="90" height="90" />
+                        <div class="fd-stars mb-2" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;
+                        </div>
+                        <p class="fst-italic text-muted mb-3">"Absolutely loved the custom cake! It was the centerpiece
+                            of our party."</p>
+                        <strong class="d-block">Eugenia Appiah</strong>
+                        <span class="small text-muted">Data Analyst</span>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="fd-testimonial-card text-center">
+                        <img src="assets/testimonial-2.jpg"
+                            alt="Customer testimonial - Environmental &amp; Development Professional"
+                            class="rounded-circle mb-3 fd-testimonial-avatar" width="90" height="90" />
+                        <div class="fd-stars mb-2" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;
+                        </div>
+                        <p class="fst-italic text-muted mb-3">"The cinnamon rolls and pastries are out of this world! A
+                            must-try for every celebration."</p>
+                        <strong class="d-block">Maame Afua Adotey</strong>
+                        <span class="small text-muted">Environmental &amp; Development Professional</span>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="fd-testimonial-card text-center">
+                        <img src="assets/testimonial-3.jpg" alt="Customer testimonial - Software Engineer"
+                            class="rounded-circle mb-3 fd-testimonial-avatar" width="90" height="90" />
+                        <div class="fd-stars mb-2" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;
+                        </div>
+                        <p class="fst-italic text-muted mb-3">"Ordering for our team event was seamless, and every
+                            single dessert tasted fresh and unforgettable."</p>
+                        <strong class="d-block">Samuel Divine Saforo</strong>
+                        <span class="small text-muted">Photographer</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Latest Blogs & Bakery News -->
+        <section class="my-5">
+            <div class="text-center mb-4">
+                <span class="fd-eyebrow">Journal &amp; Announcements</span>
+                <h2 class="h2 fw-bold">Latest Blogs &amp; Bakery News</h2>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="card h-100">
+                        <img src="assets/christmas_wedding_dessert_table.jpg" alt="Holiday Dessert Table"
+                            class="card-img-top" />
+                        <div class="card-body">
+                            <span class="badge bg-light text-dark border mb-2">Blog</span>
+                            <h3 class="h5 card-title">5 Tips for the Perfect Holiday Dessert Table</h3>
+                            <p class="card-text small text-muted">Discover how to elevate your dessert game this festive
+                                season!</p>
+                        </div>
+                        <div class="card-footer">
+                            <a class="btn btn-primary btn-sm"
+                                href="https://sanctuaryhomedecor.com/tips-for-creating-a-beautiful-holiday-dessert-table/"
+                                target="_blank" rel="noopener noreferrer">Read Article</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100">
+                        <img src="assets/istockphoto-1005962212-612x612.jpg" alt="Fresh Baking Ingredients"
+                            class="card-img-top" />
+                        <div class="card-body">
+                            <span class="badge bg-light text-dark border mb-2">Blog</span>
+                            <h3 class="h5 card-title">Why Fresh Ingredients Make All the Difference</h3>
+                            <p class="card-text small text-muted">A closer look at why we prioritize quality in every
+                                bite.</p>
+                        </div>
+                        <div class="card-footer">
+                            <a class="btn btn-primary btn-sm"
+                                href="https://www.bigbitepizza.net/news/why-fresh-ingredients-make-all-the-difference"
+                                target="_blank" rel="noopener noreferrer">Read Article</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100">
+                        <img src="assets/images.png" alt="East Legon Branch Announcement" class="card-img-top" />
+                        <div class="card-body">
+                            <span class="badge bg-light text-dark border mb-2">Bakery News</span>
+                            <h3 class="h5 card-title">New Branch Opening in East Legon</h3>
+                            <p class="card-text small text-muted">We are thrilled to announce the opening of our new
+                                branch in East Legon! Stay tuned for the grand opening date.</p>
+                        </div>
+                        <div class="card-footer">
+                            <a class="btn btn-outline-bakery btn-sm" href="#contactForm">Get Updates</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Professional Footer -->
+    <footer class="py-5 fd-footer">
+        <div class="container px-4 px-lg-5">
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <h5 class="mb-2">Frosted Dreams</h5>
+                    <p class="small mb-0">Boutique bakery by Sazi crafting bespoke cakes, pastries, and sweet moments in
+                        Kwabenya, with East Legon opening soon.</p>
+                </div>
+                <div class="col-md-4">
+                    <h6 class="mb-2">Quick Links</h6>
+                    <ul class="list-unstyled small mb-0">
+                        <li class="mb-1"><a href="index.html">Home</a></li>
+                        <li class="mb-1"><a href="About.html">About Us</a></li>
+                        <li class="mb-1"><a href="Services.html">Services &amp; Cake Estimator</a></li>
+                        <li><a href="Contact.html">Contact &amp; Orders</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-4">
+                    <h6 class="mb-2">Visit &amp; Hours</h6>
+                    <p class="small mb-1">No.3 New Market Road, Kwabenya, ST</p>
+                    <p class="small mb-1">Mon–Fri: 8:00 AM – 8:00 PM | Sat: 9:00 AM – 6:00 PM</p>
+                    <p class="small mb-0"><a href="mailto:info@frosteddreams.com">info@frosteddreams.com</a></p>
+                </div>
+            </div>
+            <hr class="border-secondary my-4" />
+            <div class="d-flex flex-wrap justify-content-between align-items-center gap-3 small">
+                <p class="m-0">&copy; 2026 Frosted Dreams. All rights reserved.</p>
+                <div class="d-flex flex-wrap align-items-center gap-3">
+                    <span class="fw-semibold">Follow Us:</span>
+                    <a href="https://www.instagram.com/frosteddreamsgh" target="_blank" rel="noopener noreferrer">Instagram</a>
+                    <a href="https://www.tiktok.com/@frosteddreamsgh" target="_blank" rel="noopener noreferrer">TikTok</a>
+                    <a href="https://www.facebook.com/frosteddreamsgh" target="_blank" rel="noopener noreferrer">Facebook</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap core JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- React 18 & Interactive Widgets -->
+    <script crossorigin src="https://unpkg.com/react@18/umd/react.production.min.js"></script>
+    <script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js"></script>
+    <script src="js/react-widgets.js"></script>
+    <!-- Core theme JS -->
+    <script src="js/scripts.js"></script>
+</body>
+
+</html>
